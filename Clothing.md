@@ -1,0 +1,6 @@
+- Wool is *amazing*. It's incredible how much longer it can last without smelling.
+- At the very least, try to buy wool undergarments (socks, underwear, undershirts), which will allow you to have less clothes without feeling like a dirtbag.
+- In colder months, use a pair of thin wool socks underneath your cheap outer socks. This will keep them from smelling, and will also protect the more expensive socks from wear and tear.
+- Keep a Tide To Go stain pen with you everywhere, as you need to protect your stuff!
+- Super-glue is great for fixing footwear.
+- Use the undershirt from the day before as your wash cloth the next morning. Now it's clean too!
