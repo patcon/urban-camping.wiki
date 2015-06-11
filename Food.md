@@ -29,3 +29,15 @@ So basically, I am eating the same thing every day. I have no allegiance to bran
   - mushrooms
   - green onion or onion
   - sweet hot house pepper
+
+## Misc
+
+- Leatherman for meal prep
+- Tupperware for meal prep
+- Small storage unit for bulk food purchases (ie. really amazing sales on the small number of food items I'm interested in)
+- Hackspace kitchen for daily meal prep
+- Camping plateware
+- Soft cooler (for packing into a bike pannier)
+- Hard-boiled eggs cooked in bulk
+- Soup supplied prepared in bulk for a few days, then stored in tupperware
+- Wide-mouth thermos for daily soup on-the-go
